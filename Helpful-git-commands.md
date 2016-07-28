@@ -1,4 +1,4 @@
-## 1. Resetting commit tree after pull request is squashed and accepted
+## Resetting commit tree after pull request is squashed and accepted
 
 `git fetch --all`
 
