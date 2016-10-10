@@ -3,7 +3,7 @@ My pull request was just accepted and squashed in GitHub. I would like to force 
 
 ### Commands
 
-This is a coarser method for dealing with squashes upstream. It's slightly more efficient if you have no changes after the GitHub squash.
+This is a coarser method for dealing with squashes upstream. It's slightly more efficient if you have no changes after the GitHub squash. If you have changes you would like to keep, check out "rebasing."
 
 `git fetch --all`  
 `git log upstream/master --`
