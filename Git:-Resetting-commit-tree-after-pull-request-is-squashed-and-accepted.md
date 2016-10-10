@@ -1,6 +1,7 @@
-## Resetting commit tree after pull request is squashed and accepted
+### Problem
+My pull request was just accepted and squashed in GitHub. I would like to force my local branch to accept that squash.
 
-Problem: My pull request was just accepted and squashed in GitHub. I would like to force my local branch to accept that squash.
+### Commands
 
 `git fetch --all`
 
