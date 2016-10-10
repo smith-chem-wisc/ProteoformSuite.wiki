@@ -20,3 +20,6 @@ Stack the new commits on the upstream_following branch:
 
 The rebase will now do its work. It's using the upstream_following branch as the new base for your master branch.
 
+## Resources
+https://www.atlassian.com/git/tutorials/rewriting-history 
+
