@@ -16,11 +16,11 @@ This will open a VIM environment with the list of commits following the base com
 4. ":wq" and ENTER to save this file
 
 The rebase will now do its work. For every squashed bunch, it will present you a commit message to edit. Here are my suggestions for editing it:  
-1. Press "i" to start inserting text
-2. Above the top comment, make a batch comment. What's the concept you're grouping here?
-3. Place "* " before each of the grouped commit comments, so they appear as bullets under the main concept. 
-4. Delete commit comments that aren't helpful, like "fix" or whatever
-5. ESCAPE, and then ":wq" then ENTER to save and get out of there
+1. Press "i" to start inserting text  
+2. Above the top comment, make a batch comment. What's the concept you're grouping here?  
+3. Place "* " before each of the grouped commit comments, so they appear as bullets under the main concept.  
+4. Delete commit comments that aren't helpful, like "fix" or whatever  
+5. ESCAPE, and then ":wq" then ENTER to save and get out of there  
 
 ## Resources
 https://www.atlassian.com/git/tutorials/rewriting-history 
