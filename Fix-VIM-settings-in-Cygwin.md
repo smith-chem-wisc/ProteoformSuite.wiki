@@ -16,3 +16,5 @@ Then, copy and paste this into the terminal:
 `set t_Sb=m  `  
 `set t_Sf=m  `  
 `hi Comment ctermfg=LightBlue  `
+
+Hit CTRL+D to end the file. Cygwin should now operate like VIM should.
