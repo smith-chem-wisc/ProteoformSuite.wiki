@@ -17,7 +17,7 @@ Then, copy and paste this into the terminal:
 `set t_Sf=m  `  
 `hi Comment ctermfg=LightBlue  `
 
-Hit CTRL+D to end the file. Cygwin should now operate like VIM should.
+Hit CTRL+D to end the file. Cygwin's VIM should now operate normally.
 
 Finally, make vim the default editor of git:  
 `git config --global core.editor "vim"`
